@@ -1,0 +1,33 @@
+{
+ "n": 3910,
+ "name": "Safety Cushion Planner",
+ "function": "financial planner for emergency fund with adjustable goals, deadlines and priorities",
+ "palette": "#facc15",
+ "layout": "bench",
+ "port": 39100,
+ "defaults": [
+  18000.0,
+  4500.0,
+  750.0,
+  18.0
+ ],
+ "result": [
+  13500.0,
+  750.0,
+  18000.0,
+  25.0
+ ],
+ "inputs": [
+  "Goal amount",
+  "Already set aside",
+  "Monthly contribution",
+  "Months until the deadline"
+ ],
+ "outputs": [
+  "Still to set aside",
+  "Monthly amount needed",
+  "Projected at deadline (current pace)",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M44 34 H102 M44 60 H102 M44 86 H102\" stroke=\"#facc15\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M16 34 l7 7 l12 -14 M16 60 l7 7 l12 -14\" fill=\"none\" stroke=\"#facc15\" stroke-width=\"7\" stroke-linecap=\"round\"/><circle cx=\"24\" cy=\"86\" r=\"7\" fill=\"#facc15\"/></svg>"
+}
