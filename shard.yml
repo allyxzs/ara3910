@@ -1,0 +1,10 @@
+name: ara3910
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Safety Cushion Planner — financial planner for emergency fund with adjustable goals, deadlines and priorities (ARA 3910, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3910:
+    main: src/main.cr
